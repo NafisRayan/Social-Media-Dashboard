@@ -200,6 +200,12 @@ dashboard/
 - Click "JSON" or "CSV" buttons to export data
 - Files are automatically timestamped
 
+### **Xquik X Analytics**
+- Fetch recent X/Twitter posts with `GET https://xquik.com/api/v1/x/tweets/search?q=from:yourhandle&limit=25`
+- Pass the JSON response to `buildXquikDashboardMetrics` in `src/lib/xquikAnalytics.ts`
+- Use the returned engagement rate, engagement count, view count, and post count in chart datasets
+- Keep the Xquik API key in your backend or local environment, not in client-side source code
+
 ## 🔧 **Configuration**
 
 ### **Environment Variables**
