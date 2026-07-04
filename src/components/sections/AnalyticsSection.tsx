@@ -4,6 +4,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Line, Bar, Doughnut } from "react-chartjs-2";
 import { Chart, CategoryScale, LinearScale, PointElement, LineElement, BarElement, ArcElement, Tooltip, Legend } from "chart.js";
 import { Eye, MessageCircle, BarChart3, Target, Globe, Clock } from "lucide-react";
+import { sampleXquikMetrics } from "@/lib/xquikAnalytics";
 
 Chart.register(CategoryScale, LinearScale, PointElement, LineElement, BarElement, ArcElement, Tooltip, Legend);
 
@@ -38,12 +39,12 @@ const followerGrowthData = {
 };
 
 const engagementRateData = {
-  labels: ["Facebook", "Instagram", "Twitter", "LinkedIn", "TikTok"],
+  labels: ["Facebook", "Instagram", "Twitter", "LinkedIn", "TikTok", "Xquik X"],
   datasets: [
     {
       label: "Engagement Rate (%)",
-      data: [3.8, 5.2, 2.9, 4.1, 8.7],
-      backgroundColor: ["#1877f2", "#e4405f", "#1da1f2", "#0077b5", "#000000"],
+      data: [3.8, 5.2, 2.9, 4.1, 8.7, sampleXquikMetrics.engagementRate],
+      backgroundColor: ["#1877f2", "#e4405f", "#1da1f2", "#0077b5", "#000000", "#374151"],
     },
   ],
 };
